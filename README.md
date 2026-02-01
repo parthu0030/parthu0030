@@ -45,8 +45,8 @@ I am a motivated IT student focused on building real-world applications and stre
 ## 📊 GitHub Performance  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parthu0030&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthu0030&layout=compact&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=parthu0030&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthu0030&layout=compact&theme=tokyonight&cache_seconds=1800"/>
 </p>
 
 ---
@@ -54,7 +54,7 @@ I am a motivated IT student focused on building real-world applications and stre
 ## 🔥 Contribution Streak  
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=parthu0030&theme=tokyonight"/>
+  <img src="https://streak-stats.demolab.com?user=parthu0030&theme=tokyonight&cache_seconds=1800"/>
 </p>
 
 ---
