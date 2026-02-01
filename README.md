@@ -1,32 +1,68 @@
+![Banner](BANNER_IMAGE_LINK)
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=B.Tech+IT+Student;MERN+Stack+Developer;AI+%26+ML+Learner;Building+Real+World+Projects" />
+</p>
+
 # Hi 👋 I'm Parthu  
 
-🎓 B.Tech IT Student | 💻 Aspiring Full-Stack Developer | 🤖 AI/ML Learner  
+🎓 B.Tech IT Student | 💻 Aspiring Full-Stack Developer | 🤖 AI/ML Enthusiast  
 
-I am a passionate IT student focused on building real-world projects and improving my problem-solving skills. I enjoy working on web technologies and exploring Artificial Intelligence & Machine Learning using Python. I believe in continuous learning and writing clean, practical code.
+I am a motivated IT student focused on building real-world applications and strengthening my problem-solving skills. I enjoy working with modern web technologies and exploring Artificial Intelligence & Machine Learning using Python. I believe in continuous learning, writing clean code, and building practical solutions.
 
-- Learning MERN Stack (MongoDB, Express, React, Node.js)  
-- Exploring AI & Machine Learning with Python  
-- Building portfolio-ready full-stack projects
+---
 
-## 🌐 Connect With Me:
+## 🚀 Currently Working On  
+
+- 🌱 Learning MERN Stack (MongoDB, Express, React, Node.js)  
+- 🤖 Exploring AI & Machine Learning with Python  
+- 🛠 Building portfolio-ready full-stack projects  
+
+---
+
+## 🌐 Connect With Me  
 
 <p align="left">
-<a href="https://www.linkedin.com/in/panchal-parth-5414b6320" target="_blank">
+<a href="https://www.linkedin.com/in/panchal-parth-5414b6320">
   <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
 </a>
 
-<a href="https://www.instagram.com/parthu_0030" target="_blank">
+<a href="https://www.instagram.com/parthu_0030">
   <img src="https://skillicons.dev/icons?i=instagram" height="40"/>
 </a>
 </p>
 
-# Languages & Tools :
+---
+
+## 🧰 Languages & Tools  
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,python,java,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,python,java,git,github,vscode,tensorflow" />
 </p>
 
+---
 
-I enjoy learning new technologies and adapting quickly to modern development trends while keeping strong fundamentals in programming.
+## 📊 GitHub Performance  
 
-Feel free to explore my repositories and connect with me!
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=parthu0030&show_icons=true&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthu0030&layout=compact&theme=tokyonight" height="170"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak  
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=parthu0030&theme=tokyonight"/>
+</p>
+
+---
+
+## ⚡ About Me  
+
+I enjoy learning new technologies and adapting quickly to modern development trends while maintaining strong programming fundamentals. My goal is to become a skilled full-stack developer and contribute to impactful software projects.
+
+---
+
+⭐ Feel free to explore my repositories and connect with me!
