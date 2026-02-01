@@ -6,7 +6,12 @@ I am a passionate IT student focused on building real-world projects and improvi
 
 - Learning MERN Stack (MongoDB, Express, React, Node.js)  
 - Exploring AI & Machine Learning with Python  
-- Building portfolio-ready full-stack projects  
+- Building portfolio-ready full-stack projects
+
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,python,java,git,github,vscode" />
+</p>
 
 # Connect With Me :
 - Email: panchalparth2530@gmail.com  
