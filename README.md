@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi 👋 I'm Parthu  
 
-<!--
-**parthu0030/parthu0030** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech IT Student | 💻 Aspiring Full-Stack Developer | 🤖 AI/ML Learner  
 
-Here are some ideas to get you started:
+I am a passionate IT student focused on building real-world projects and improving my problem-solving skills. I enjoy working on web technologies and exploring Artificial Intelligence & Machine Learning using Python. I believe in continuous learning and writing clean, practical code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning MERN Stack (MongoDB, Express, React, Node.js)  
+- Exploring AI & Machine Learning with Python  
+- Building portfolio-ready full-stack projects  
+
+# Connect With Me :
+- Email: panchalparth2530@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/panchal-parth-5414b6320  
+
+
+I enjoy learning new technologies and adapting quickly to modern development trends while keeping strong fundamentals in programming.
+
+Feel free to explore my repositories and connect with me!
