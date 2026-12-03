@@ -8,7 +8,7 @@ B.Tech Information Technology student in Ahmedabad, India. I build full-stack we
 ## About
 
 - I like turning an idea into a working product: API, database, UI and deployment.
-- Most of my recent work combines a web or desktop app with an AI or security component, such as LLM-backed analysis, retrieval-augmented generation or network traffic inspection.
+- Most of my recent work combines a web or desktop app with an AI or security component, such as LLM-generated content, auditing language models, or inspecting industrial network traffic.
 - I am looking for internship and entry-level software engineering roles.
 
 ## Education
